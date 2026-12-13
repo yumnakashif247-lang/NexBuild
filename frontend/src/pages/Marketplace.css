@@ -1,0 +1,285 @@
+
+.marketplace-page {
+  min-height: 100vh;
+  background: #f6f8fa;
+  color: #172536;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.market-nav {
+  height: 72px;
+  background: white;
+  border-bottom: 1px solid #e7ebef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+}
+
+.market-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #142235;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.market-logo svg {
+  color: #e9872c;
+}
+
+.market-nav > div {
+  display: flex;
+  gap: 25px;
+}
+
+.market-nav > div a {
+  color: #526170;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.market-hero {
+  padding: 65px 20px;
+  text-align: center;
+  background: #142538;
+  color: white;
+}
+
+.market-hero > span {
+  color: #f3a34e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.market-hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 17px 0 12px;
+}
+
+.market-hero h1 strong {
+  color: #f39a38;
+}
+
+.market-hero p {
+  color: #bdc8d5;
+  font-size: 14px;
+}
+
+.market-search {
+  display: flex;
+  align-items: center;
+  max-width: 650px;
+  margin: 28px auto 0;
+  padding: 6px 7px 6px 15px;
+  background: white;
+  border-radius: 9px;
+  color: #82909e;
+  gap: 10px;
+}
+
+.market-search input {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  outline: 0;
+  padding: 12px 0;
+  font-size: 13px;
+  color: #172536;
+}
+
+.market-search button {
+  border: 0;
+  border-radius: 7px;
+  padding: 12px 19px;
+  background: #e9872c;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.market-content {
+  max-width: 1180px;
+  margin: auto;
+  padding: 45px 22px;
+}
+
+.market-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.market-heading h2 {
+  font-size: 23px;
+}
+
+.market-heading p {
+  color: #84909c;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.market-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.market-filters button {
+  border: 1px solid #dfe5ea;
+  border-radius: 20px;
+  background: white;
+  padding: 9px 17px;
+  color: #657280;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.market-filters button.active {
+  background: #142538;
+  color: white;
+  border-color: #142538;
+}
+
+.material-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.material-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e6ebef;
+  border-radius: 11px;
+  transition: 0.2s;
+}
+
+.material-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #17253612;
+}
+
+.material-card > img {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  display: block;
+}
+
+.material-card-body {
+  padding: 18px;
+}
+
+.material-category {
+  color: #dc812c;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.material-card h3 {
+  margin: 9px 0 6px;
+  font-size: 18px;
+}
+
+.material-condition {
+  color: #29966b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.material-info {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 17px 0;
+  color: #778391;
+  font-size: 11px;
+}
+
+.material-info span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.material-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #edf0f3;
+  padding-top: 15px;
+  gap: 8px;
+}
+
+.material-card-bottom strong {
+  font-size: 17px;
+}
+
+.material-card-bottom a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 11px;
+  border-radius: 6px;
+  background: #e9872c;
+  color: white;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.market-empty {
+  padding: 50px;
+  text-align: center;
+  color: #82909e;
+}
+
+.market-empty h3 {
+  color: #172536;
+  margin: 10px 0;
+}
+
+.market-disclaimer {
+  margin-top: 28px;
+  text-align: center;
+  color: #8b96a2;
+  font-size: 11px;
+}
+
+@media (max-width: 800px) {
+  .material-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .market-nav {
+    padding: 0 16px;
+  }
+
+  .market-nav > div {
+    gap: 12px;
+  }
+
+  .market-nav > div a {
+    font-size: 11px;
+  }
+
+  .material-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .market-search button {
+    padding: 11px;
+  }
+}

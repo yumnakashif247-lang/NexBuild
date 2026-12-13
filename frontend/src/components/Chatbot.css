@@ -1,0 +1,213 @@
+
+.nexbot-container {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 9999;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.nexbot-toggle {
+  width: 62px;
+  height: 62px;
+  border: none;
+  border-radius: 50%;
+  background: #17334e;
+  color: #f0b15d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(15, 37, 57, .25);
+  transition: .25s ease;
+}
+
+.nexbot-toggle:hover {
+  background: #244b6b;
+  transform: translateY(-4px);
+}
+
+.nexbot-window {
+  position: absolute;
+  right: 0;
+  bottom: 78px;
+  width: 365px;
+  height: 510px;
+  max-height: calc(100vh - 125px);
+  background: #fff;
+  border-radius: 17px;
+  border: 1px solid #e4e9ef;
+  box-shadow: 0 18px 60px rgba(13, 35, 55, .2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: nexbot-appear .2s ease;
+}
+
+@keyframes nexbot-appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nexbot-header {
+  min-height: 77px;
+  padding: 14px 17px;
+  background: #17334e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nexbot-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nexbot-avatar {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: rgba(237, 173, 94, .17);
+  color: #f0b15d;
+  border-radius: 12px;
+}
+
+.nexbot-heading h3 {
+  margin: 0 0 5px;
+  color: white;
+  font-size: 15px;
+}
+
+.nexbot-heading span {
+  color: #c5d2dd;
+  font-size: 11px;
+}
+
+.nexbot-close {
+  border: none;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  padding: 7px;
+}
+
+.nexbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  background: #f6f8fa;
+}
+
+.nexbot-message {
+  max-width: 85%;
+  padding: 12px 14px;
+  border-radius: 13px;
+  font-size: 13px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.bot-message {
+  align-self: flex-start;
+  background: white;
+  color: #34485b;
+  border: 1px solid #e7ebef;
+  border-bottom-left-radius: 4px;
+}
+
+.user-message {
+  align-self: flex-end;
+  background: #17334e;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.nexbot-typing {
+  color: #9a7b51;
+  font-style: italic;
+}
+
+.nexbot-input-area {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  padding: 12px;
+  background: white;
+  border-top: 1px solid #e9edf1;
+}
+
+.nexbot-input-area input {
+  flex: 1;
+  min-width: 0;
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid #e1e7ed;
+  border-radius: 9px;
+  outline: none;
+  font-size: 12px;
+  color: #263b50;
+}
+
+.nexbot-input-area input:focus {
+  border-color: #c18a45;
+}
+
+.nexbot-input-area button {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 9px;
+  background: #d99a4a;
+  color: white;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.nexbot-input-area button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.nexbot-footer {
+  padding: 8px;
+  text-align: center;
+  color: #929eaa;
+  font-size: 10px;
+  background: white;
+}
+
+@media (max-width: 480px) {
+  .nexbot-container {
+    right: 15px;
+    bottom: 15px;
+  }
+
+  .nexbot-window {
+    position: fixed;
+    right: 10px;
+    left: 10px;
+    bottom: 88px;
+    width: auto;
+    height: min(510px, calc(100dvh - 115px));
+  }
+
+  .nexbot-toggle {
+    width: 56px;
+    height: 56px;
+  }
+}

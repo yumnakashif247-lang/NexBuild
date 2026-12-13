@@ -1,0 +1,261 @@
+
+.vendor-profile-page {
+  min-height: 100vh;
+  background: #f5f6f8;
+  color: #17243a;
+}
+
+.vendor-profile-header {
+  height: 75px;
+  background: #101e32;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+}
+
+.vendor-logo {
+  color: white;
+  font-size: 24px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.back-market {
+  color: white;
+  text-decoration: none;
+}
+
+.vendor-cover {
+  background: white;
+  padding: 45px 7%;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #e6e9ee;
+}
+
+.vendor-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 18px;
+  background: #fff0df;
+  color: #ed861f;
+  display: grid;
+  place-items: center;
+}
+
+.vendor-information {
+  flex: 1;
+  min-width: 220px;
+}
+
+.vendor-label,
+.vendor-section-heading span {
+  color: #e5821b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.vendor-information h1 {
+  margin: 7px 0;
+  font-size: 30px;
+}
+
+.vendor-information p {
+  color: #718096;
+  margin: 0 0 13px;
+}
+
+.vendor-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  color: #657187;
+  font-size: 14px;
+}
+
+.vendor-meta span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.contact-vendor-button {
+  background: #ee871f;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.vendor-products-section {
+  padding: 55px 7%;
+}
+
+.vendor-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.vendor-section-heading h2 {
+  font-size: 29px;
+  margin: 8px 0;
+}
+
+.vendor-section-heading p {
+  color: #718096;
+  margin: 0;
+}
+
+.vendor-section-heading strong {
+  color: #34445b;
+}
+
+.vendor-material-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.vendor-material-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e8ebef;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.vendor-material-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(20, 35, 55, 0.09);
+}
+
+.vendor-material-image {
+  height: 220px;
+  background: #e9edf2;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.vendor-material-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vendor-material-content {
+  padding: 20px;
+}
+
+.vendor-category {
+  color: #e5821b;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.vendor-material-content h3 {
+  margin: 9px 0;
+  font-size: 19px;
+}
+
+.vendor-material-content p {
+  color: #758195;
+  font-size: 14px;
+  min-height: 40px;
+}
+
+.vendor-price {
+  color: #14243b;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.vendor-price small {
+  font-size: 13px;
+  font-weight: 400;
+  color: #758195;
+}
+
+.vendor-product-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #718096;
+  font-size: 13px;
+  margin-bottom: 17px;
+}
+
+.view-material-button {
+  display: block;
+  text-align: center;
+  background: #14243b;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.vendor-empty,
+.vendor-loading,
+.vendor-error {
+  text-align: center;
+  padding: 65px 20px;
+  color: #718096;
+}
+
+.vendor-profile-footer {
+  text-align: center;
+  padding: 25px;
+  color: #8791a0;
+  background: white;
+}
+
+@media (max-width: 900px) {
+  .vendor-material-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .vendor-material-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vendor-cover {
+    padding: 30px 5%;
+  }
+
+  .vendor-products-section {
+    padding: 35px 5%;
+  }
+
+  .vendor-information h1 {
+    font-size: 24px;
+  }
+
+  .vendor-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .contact-vendor-button {
+    width: 100%;
+    justify-content: center;
+  }
+}
